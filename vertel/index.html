@@ -27,17 +27,19 @@
   </noscript>
   <script>window.__VERTEL_LOCAL_ASSETS__ = true;</script>
   <script src="vendor/react.production.min.js"></script>
-  <script src="react-dom.part1.js"></script>
-  <script src="react-dom.part2.js"></script>
-  <script src="react-dom.part3.js"></script>
-  <script src="react-dom.part4.js"></script>
-  <script src="react-dom.part5.js"></script>
-  <script src="react-dom.part6.js"></script>
-  <script src="react-dom.part7.js"></script>
-  <script src="p1.js" defer></script>
-  <script src="p2.js" defer></script>
-  <script src="p3.js" defer></script>
-  <script src="p4.js" defer></script></body>
+  <script>
+  (function () {
+    var urls = ["react-dom.part1.js", "react-dom.part2.js", "react-dom.part3.js", "react-dom.part4.js", "react-dom.part5.js", "react-dom.part6.js", "react-dom.part7.js", "p1.js", "p2.js", "p3.js", "p4.js"];
+    Promise.all(urls.map(function (u) { return fetch(u).then(function (r) { return r.text(); }); }))
+      .then(function (parts) {
+        var s = document.createElement("script");
+        s.src = URL.createObjectURL(new Blob([parts.join("")], { type: "text/javascript;charset=utf-8" }));
+        document.head.appendChild(s);
+      })
+      .catch(function (e) { console.error("chunk load failed", e); });
+  })();
+  </script>
+</body>
 </html>
 
 

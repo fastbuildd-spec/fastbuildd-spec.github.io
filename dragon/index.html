@@ -24,18 +24,19 @@
   </head>
   <body>
     <div id="root"></div>
-  <script src="dragon.p1.js"></script>
-  <script src="dragon.p2.js"></script>
-  <script src="dragon.p3.js"></script>
-  <script src="dragon.p4.js"></script>
-  <script src="dragon.p5.js"></script>
-  <script src="dragon.p6.js"></script>
-  <script src="dragon.p7.js"></script>
-  <script src="dragon.p8.js"></script>
-  <script src="dragon.p9.js"></script>
-  <script src="dragon.p10.js"></script>
-  <script src="dragon.p11.js"></script>
-  <script src="dragon.p12.js"></script></body>
+  <script>
+  (function () {
+    var urls = ["dragon.p1.js", "dragon.p2.js", "dragon.p3.js", "dragon.p4.js", "dragon.p5.js", "dragon.p6.js", "dragon.p7.js", "dragon.p8.js", "dragon.p9.js", "dragon.p10.js", "dragon.p11.js", "dragon.p12.js"];
+    Promise.all(urls.map(function (u) { return fetch(u).then(function (r) { return r.text(); }); }))
+      .then(function (parts) {
+        var s = document.createElement("script");
+        s.src = URL.createObjectURL(new Blob([parts.join("")], { type: "text/javascript;charset=utf-8" }));
+        document.head.appendChild(s);
+      })
+      .catch(function (e) { console.error("chunk load failed", e); });
+  })();
+  </script>
+</body>
 </html>
 
 
