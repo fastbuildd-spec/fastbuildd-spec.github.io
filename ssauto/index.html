@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QS auto — авто из Китая, Кореи и Японии</title>
+<link href="../fonts/ssauto.css" rel="stylesheet">
+<link rel="stylesheet" href="ssauto.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo"><div class="mark">Q</div>QS<span> auto</span></div>
+    <nav>
+      <a href="#features">Преимущества</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#contact" class="cta-nav">Заявка</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Авто из Азии <span class="accent">под ключ</span></h1>
+      <p>Подбор, проверка и доставка автомобилей из Китая, Кореи и Японии. Калькулятор растаможки, живой каталог и ответ менеджера в Telegram за минуты.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#contact">Оставить заявку</a>
+        <a class="btn btn-white" href="#calc">Рассчитать стоимость</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="stat-grid">
+        <div class="stat"><b>3</b><span>страны поставки</span></div>
+        <div class="stat"><b>24/7</b><span>каталог онлайн</span></div>
+        <div class="stat"><b>&lt;5 мин</b><span>ответ в Telegram</span></div>
+        <div class="stat"><b>100%</b><span>проверка по VIN</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <span>Китай</span><span>·</span><span>Корея</span><span>·</span><span>Япония</span><span>·</span><span>Растаможка</span><span>·</span><span>Доставка</span><span>·</span><span>Оформление</span>
+  </div>
+</div>
+
+<section id="features" class="section">
+  <div class="section-head reveal">
+    <div class="left">
+      <div class="kicker">Преимущества</div>
+      <h2>Почему выбирают QS auto</h2>
+      <p>Всё в одном месте: от подбора до доставки и оформления.</p>
+    </div>
+  </div>
+  <div class="features">
+    <div class="feat reveal"><div class="icon">🚗</div><h3>Китай · Корея · Япония</h3><p>Подбор под бюджет и задачи, проверка по VIN и истории.</p></div>
+    <div class="feat reveal"><div class="icon">∑</div><h3>Калькулятор растаможки</h3><p>Полная стоимость ввоза — прямо на сайте, без звонков.</p></div>
+    <div class="feat reveal"><div class="icon">↻</div><h3>Автообновление каталога</h3><p>Новые позиции подтягиваются автоматически.</p></div>
+    <div class="feat reveal"><div class="icon">✈</div><h3>Отклик в Telegram</h3><p>Заявка мгновенно у менеджера — ответ за минуты.</p></div>
+  </div>
+</section>
+
+<section id="calc" class="calc-section">
+  <div class="section">
+    <div class="calc-wrap">
+      <div>
+        <div class="section-head reveal" style="margin-bottom:24px">
+          <div class="left">
+            <div class="kicker">Инструмент</div>
+            <h2>Калькулятор растаможки</h2>
+            <p>Узнайте полную стоимость ввоза за 10 секунд.</p>
+          </div>
+        </div>
+        <div class="calc reveal">
+          <div class="row2">
+            <div class="field"><label>Страна происхождения</label>
+              <select id="country"><option value="china">Китай</option><option value="korea">Корея</option><option value="japan">Япония</option></select></div>
+            <div class="field"><label>Тип двигателя</label>
+              <select id="engine"><option value="gas">Бензин</option><option value="diesel">Дизель</option><option value="hybrid">Гибрид</option><option value="ev">Электро</option></select></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label>Стоимость авто, ₽</label><input id="price" type="number" value="1500000"></div>
+            <div class="field"><label>Объём, см³</label><input id="vol" type="number" value="2000"></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label>Год выпуска</label><input id="year" type="number" value="2022"></div>
+            <div class="field"><label>Мощность, л.с.</label><input id="hp" type="number" value="150"></div>
+          </div>
+          <button class="btn btn-primary" onclick="calc()" style="width:100%">Рассчитать</button>
+          <div class="result">
+            <div class="label">Итого под ключ</div>
+            <div class="big" id="total">—</div>
+            <div class="break" id="breakdown"></div>
+          </div>
+        </div>
+      </div>
+      <div class="calc-side reveal">
+        <h3>Как считается</h3>
+        <p>Упрощённая модель: пошлина, утильсбор, таможенные сборы и логистика. Точный расчёт — у менеджера.</p>
+        <ul>
+          <li><span class="dot"></span>Пошлина зависит от страны и стоимости авто</li>
+          <li><span class="dot"></span>Утильсбор — от возраста и мощности</li>
+          <li><span class="dot"></span>Логистика включена в итог</li>
+          <li><span class="dot"></span>Электро и гибрид — льготные ставки по запросу</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Оставьте заявку — ответим в Telegram</h2>
+      <p>Менеджер свяжется в течение 5 минут и подберёт варианты под ваш бюджет.</p>
+    </div>
+    <form class="form reveal" id="lead">
+      <input name="name" placeholder="Ваше имя" required>
+      <input name="phone" placeholder="Телефон или @username" required>
+      <input name="car" placeholder="Какое авто интересует">
+      <button type="submit" id="send">Отправить в Telegram</button>
+      <div class="status" id="status"></div>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 <b>QS auto</b> · Авто из Китая, Кореи и Японии</footer>
+
+<script src="ssauto.js"></script>
+</body>
+</html>
+

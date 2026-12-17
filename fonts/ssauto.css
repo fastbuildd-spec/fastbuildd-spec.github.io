@@ -1,0 +1,243 @@
+/* local Google Fonts subsets for ssauto */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(ssautoaa-1.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(ssautoaa-2.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(ssautoaa-3.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(ssautoaa-4.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(ssautoaa-5.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(ssautoaa-6.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(ssautoaa-7.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(ssautoaa-8.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(ssautoaa-9.woff2) format('woff2');
+  unicode-range: U+20-22, U+2c-32, U+38, U+3a, U+3c-3e, U+43-46, U+4f-51, U+53-55, U+59, U+61, U+63-69, U+6b-70, U+72-77;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(ssautoab-1.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(ssautoab-2.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(ssautoab-3.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(ssautoab-4.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(ssautoab-5.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(ssautoab-6.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(ssautoab-7.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(ssautoab-8.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(ssautoab-9.woff2) format('woff2');
+  unicode-range: U+23-2b, U+33-37, U+39, U+3b, U+3f-42, U+48-4e, U+52, U+56, U+58, U+5c, U+5f-60, U+62, U+6a, U+71, U+78-7d, U+a9, U+b3, U+b7;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(ssautob-1.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(ssautob-2.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(ssautob-3.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(ssautob-4.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(ssautob-5.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(ssautob-6.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(ssautob-7.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(ssautob-8.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(ssautob-9.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+40e, U+410-414, U+417-423, U+42d, U+42f-44c, U+44e-44f, U+451, U+45e, U+4c2, U+4d0-4d3, U+4d7, U+4dd-4df, U+4e4-4e7, U+4ec, U+4f0-4f1, U+4f5, U+4f9, U+2014, U+20bd, U+21bb, U+2211, U+2705, U+2708, U+feff, U+1f514, U+1f697;
+}

@@ -1,0 +1,288 @@
+/* local Google Fonts subsets for index */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexaa-1.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexaa-2.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexaa-3.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(indexaa-4.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexaa-5.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexaa-6.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexaa-7.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(indexaa-8.woff2) format('woff2');
+  unicode-range: U+20-23, U+2c-31, U+34, U+38, U+3a, U+3c-3e, U+41-46, U+4d, U+4f-50, U+54, U+59, U+61-69, U+6c-70, U+72-77, U+79;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexab-1.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexab-2.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexab-3.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(indexab-4.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexab-5.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexab-6.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexab-7.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(indexab-8.woff2) format('woff2');
+  unicode-range: U+25-2b, U+32-33, U+35-37, U+39, U+3b, U+3f-40, U+47-4c, U+4e, U+51-53, U+55-58, U+5a-5b, U+5d, U+5f, U+6a-6b, U+71, U+78, U+7a-7d, U+a9, U+ab, U+b7, U+bb, U+d7;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexba-1.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexba-2.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexba-3.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(indexba-4.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexba-5.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexba-6.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexba-7.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(indexba-8.woff2) format('woff2');
+  unicode-range: U+306, U+414, U+41a, U+424, U+430-435, U+437-444, U+446-447, U+44b, U+44e-44f, U+45e, U+4d1, U+4d7, U+2014;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexbb-1.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexbb-2.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexbb-3.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}
+
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(indexbb-4.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(indexbb-5.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(indexbb-6.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(indexbb-7.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}
+
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(indexbb-8.woff2) format('woff2');
+  unicode-range: U+308, U+401, U+410-412, U+415-418, U+41b-423, U+425, U+427-428, U+42f, U+435-436, U+445, U+448-449, U+44c-44d, U+451, U+4d2, U+4dc-4de, U+4e4, U+4e6, U+4ed, U+4f0, U+4f4, U+2192;
+}

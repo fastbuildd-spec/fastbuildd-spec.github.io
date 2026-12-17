@@ -1,0 +1,315 @@
+/* local Google Fonts subsets for cotton */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonaaa-1.woff2) format('woff2');
+  unicode-range: U+20-22, U+3c-3e, U+43-45, U+4f-50, U+54, U+59, U+61, U+64-65, U+67-68, U+6c-6e, U+72, U+74-75;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonaaa-2.woff2) format('woff2');
+  unicode-range: U+20-22, U+3c-3e, U+43-45, U+4f-50, U+54, U+59, U+61, U+64-65, U+67-68, U+6c-6e, U+72, U+74-75;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonaaa-3.woff2) format('woff2');
+  unicode-range: U+20-22, U+3c-3e, U+43-45, U+4f-50, U+54, U+59, U+61, U+64-65, U+67-68, U+6c-6e, U+72, U+74-75;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonaaa-4.woff2) format('woff2');
+  unicode-range: U+20-22, U+3c-3e, U+43-45, U+4f-50, U+54, U+59, U+61, U+64-65, U+67-68, U+6c-6e, U+72, U+74-75;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(cottonaaa-5.woff2) format('woff2');
+  unicode-range: U+20-22, U+3c-3e, U+43-45, U+4f-50, U+54, U+59, U+61, U+64-65, U+67-68, U+6c-6e, U+72, U+74-75;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonaaa-6.woff2) format('woff2');
+  unicode-range: U+20-22, U+3c-3e, U+43-45, U+4f-50, U+54, U+59, U+61, U+64-65, U+67-68, U+6c-6e, U+72, U+74-75;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonaaa-7.woff2) format('woff2');
+  unicode-range: U+20-22, U+3c-3e, U+43-45, U+4f-50, U+54, U+59, U+61, U+64-65, U+67-68, U+6c-6e, U+72, U+74-75;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonaab-1.woff2) format('woff2');
+  unicode-range: U+2c-32, U+38, U+3a, U+3f, U+41, U+46, U+4d, U+55, U+63, U+66, U+69, U+6b, U+6f-70, U+73, U+76-77;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonaab-2.woff2) format('woff2');
+  unicode-range: U+2c-32, U+38, U+3a, U+3f, U+41, U+46, U+4d, U+55, U+63, U+66, U+69, U+6b, U+6f-70, U+73, U+76-77;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonaab-3.woff2) format('woff2');
+  unicode-range: U+2c-32, U+38, U+3a, U+3f, U+41, U+46, U+4d, U+55, U+63, U+66, U+69, U+6b, U+6f-70, U+73, U+76-77;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonaab-4.woff2) format('woff2');
+  unicode-range: U+2c-32, U+38, U+3a, U+3f, U+41, U+46, U+4d, U+55, U+63, U+66, U+69, U+6b, U+6f-70, U+73, U+76-77;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(cottonaab-5.woff2) format('woff2');
+  unicode-range: U+2c-32, U+38, U+3a, U+3f, U+41, U+46, U+4d, U+55, U+63, U+66, U+69, U+6b, U+6f-70, U+73, U+76-77;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonaab-6.woff2) format('woff2');
+  unicode-range: U+2c-32, U+38, U+3a, U+3f, U+41, U+46, U+4d, U+55, U+63, U+66, U+69, U+6b, U+6f-70, U+73, U+76-77;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonaab-7.woff2) format('woff2');
+  unicode-range: U+2c-32, U+38, U+3a, U+3f, U+41, U+46, U+4d, U+55, U+63, U+66, U+69, U+6b, U+6f-70, U+73, U+76-77;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonaba-1.woff2) format('woff2');
+  unicode-range: U+23, U+25-26, U+28-29, U+33-37, U+39, U+3b, U+40, U+47-48, U+4c, U+4e, U+52-53, U+62, U+79-7a, U+ab, U+bb;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonaba-2.woff2) format('woff2');
+  unicode-range: U+23, U+25-26, U+28-29, U+33-37, U+39, U+3b, U+40, U+47-48, U+4c, U+4e, U+52-53, U+62, U+79-7a, U+ab, U+bb;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonaba-3.woff2) format('woff2');
+  unicode-range: U+23, U+25-26, U+28-29, U+33-37, U+39, U+3b, U+40, U+47-48, U+4c, U+4e, U+52-53, U+62, U+79-7a, U+ab, U+bb;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonaba-4.woff2) format('woff2');
+  unicode-range: U+23, U+25-26, U+28-29, U+33-37, U+39, U+3b, U+40, U+47-48, U+4c, U+4e, U+52-53, U+62, U+79-7a, U+ab, U+bb;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(cottonaba-5.woff2) format('woff2');
+  unicode-range: U+23, U+25-26, U+28-29, U+33-37, U+39, U+3b, U+40, U+47-48, U+4c, U+4e, U+52-53, U+62, U+79-7a, U+ab, U+bb;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonaba-6.woff2) format('woff2');
+  unicode-range: U+23, U+25-26, U+28-29, U+33-37, U+39, U+3b, U+40, U+47-48, U+4c, U+4e, U+52-53, U+62, U+79-7a, U+ab, U+bb;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonaba-7.woff2) format('woff2');
+  unicode-range: U+23, U+25-26, U+28-29, U+33-37, U+39, U+3b, U+40, U+47-48, U+4c, U+4e, U+52-53, U+62, U+79-7a, U+ab, U+bb;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonabb-1.woff2) format('woff2');
+  unicode-range: U+24, U+27, U+2a-2b, U+42, U+49, U+51, U+56, U+58, U+5b, U+5d, U+5f-60, U+6a, U+71, U+78, U+7b-7d, U+a9, U+b2, U+b7, U+d7;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonabb-2.woff2) format('woff2');
+  unicode-range: U+24, U+27, U+2a-2b, U+42, U+49, U+51, U+56, U+58, U+5b, U+5d, U+5f-60, U+6a, U+71, U+78, U+7b-7d, U+a9, U+b2, U+b7, U+d7;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonabb-3.woff2) format('woff2');
+  unicode-range: U+24, U+27, U+2a-2b, U+42, U+49, U+51, U+56, U+58, U+5b, U+5d, U+5f-60, U+6a, U+71, U+78, U+7b-7d, U+a9, U+b2, U+b7, U+d7;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonabb-4.woff2) format('woff2');
+  unicode-range: U+24, U+27, U+2a-2b, U+42, U+49, U+51, U+56, U+58, U+5b, U+5d, U+5f-60, U+6a, U+71, U+78, U+7b-7d, U+a9, U+b2, U+b7, U+d7;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(cottonabb-5.woff2) format('woff2');
+  unicode-range: U+24, U+27, U+2a-2b, U+42, U+49, U+51, U+56, U+58, U+5b, U+5d, U+5f-60, U+6a, U+71, U+78, U+7b-7d, U+a9, U+b2, U+b7, U+d7;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonabb-6.woff2) format('woff2');
+  unicode-range: U+24, U+27, U+2a-2b, U+42, U+49, U+51, U+56, U+58, U+5b, U+5d, U+5f-60, U+6a, U+71, U+78, U+7b-7d, U+a9, U+b2, U+b7, U+d7;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonabb-7.woff2) format('woff2');
+  unicode-range: U+24, U+27, U+2a-2b, U+42, U+49, U+51, U+56, U+58, U+5b, U+5d, U+5f-60, U+6a, U+71, U+78, U+7b-7d, U+a9, U+b2, U+b7, U+d7;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonb-1.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+401, U+410-412, U+414-422, U+424-425, U+427, U+42d, U+430-449, U+44b-44f, U+451, U+45e, U+4c1-4c2, U+4d0-4d3, U+4d6-4d7, U+4dc-4df, U+4e4-4e7, U+4ec-4ed, U+4f1, U+4f4-4f5, U+4f9, U+2014, U+2026, U+20bd, U+2212, U+26a1, U+2708, U+2713, U+2715, U+2767, U+27f3, U+1f331, U+1f447, U+1f4e6;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonb-2.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+401, U+410-412, U+414-422, U+424-425, U+427, U+42d, U+430-449, U+44b-44f, U+451, U+45e, U+4c1-4c2, U+4d0-4d3, U+4d6-4d7, U+4dc-4df, U+4e4-4e7, U+4ec-4ed, U+4f1, U+4f4-4f5, U+4f9, U+2014, U+2026, U+20bd, U+2212, U+26a1, U+2708, U+2713, U+2715, U+2767, U+27f3, U+1f331, U+1f447, U+1f4e6;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonb-3.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+401, U+410-412, U+414-422, U+424-425, U+427, U+42d, U+430-449, U+44b-44f, U+451, U+45e, U+4c1-4c2, U+4d0-4d3, U+4d6-4d7, U+4dc-4df, U+4e4-4e7, U+4ec-4ed, U+4f1, U+4f4-4f5, U+4f9, U+2014, U+2026, U+20bd, U+2212, U+26a1, U+2708, U+2713, U+2715, U+2767, U+27f3, U+1f331, U+1f447, U+1f4e6;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(cottonb-4.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+401, U+410-412, U+414-422, U+424-425, U+427, U+42d, U+430-449, U+44b-44f, U+451, U+45e, U+4c1-4c2, U+4d0-4d3, U+4d6-4d7, U+4dc-4df, U+4e4-4e7, U+4ec-4ed, U+4f1, U+4f4-4f5, U+4f9, U+2014, U+2026, U+20bd, U+2212, U+26a1, U+2708, U+2713, U+2715, U+2767, U+27f3, U+1f331, U+1f447, U+1f4e6;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(cottonb-5.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+401, U+410-412, U+414-422, U+424-425, U+427, U+42d, U+430-449, U+44b-44f, U+451, U+45e, U+4c1-4c2, U+4d0-4d3, U+4d6-4d7, U+4dc-4df, U+4e4-4e7, U+4ec-4ed, U+4f1, U+4f4-4f5, U+4f9, U+2014, U+2026, U+20bd, U+2212, U+26a1, U+2708, U+2713, U+2715, U+2767, U+27f3, U+1f331, U+1f447, U+1f4e6;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(cottonb-6.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+401, U+410-412, U+414-422, U+424-425, U+427, U+42d, U+430-449, U+44b-44f, U+451, U+45e, U+4c1-4c2, U+4d0-4d3, U+4d6-4d7, U+4dc-4df, U+4e4-4e7, U+4ec-4ed, U+4f1, U+4f4-4f5, U+4f9, U+2014, U+2026, U+20bd, U+2212, U+26a1, U+2708, U+2713, U+2715, U+2767, U+27f3, U+1f331, U+1f447, U+1f4e6;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(cottonb-7.woff2) format('woff2');
+  unicode-range: U+306, U+308, U+401, U+410-412, U+414-422, U+424-425, U+427, U+42d, U+430-449, U+44b-44f, U+451, U+45e, U+4c1-4c2, U+4d0-4d3, U+4d6-4d7, U+4dc-4df, U+4e4-4e7, U+4ec-4ed, U+4f1, U+4f4-4f5, U+4f9, U+2014, U+2026, U+20bd, U+2212, U+26a1, U+2708, U+2713, U+2715, U+2767, U+27f3, U+1f331, U+1f447, U+1f4e6;
+}

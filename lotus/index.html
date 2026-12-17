@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lake Lotus — аналитика продаж в реальном времени</title>
+<meta name="description" content="Lake Lotus — панель аналитики для отслеживания продаж и работы отдела в реальном времени.">
+<link href="../fonts/lotus.css" rel="stylesheet">
+<link rel="stylesheet" href="lotus.css">
+</head>
+<body>
+
+<header>
+  <div class="hdr">
+    <a class="logo" href="#">
+      <span class="mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3c2.5 4 3.5 7.5 3.5 11 0 3-1.2 5.5-3.5 7.5-2.3-2-3.5-4.5-3.5-7.5C12.5 10.5 13.5 7 16 3Z" fill="#5EE6D2"/><path d="M16 21.5c-3.2-.8-6-2.6-8.4-5.4 3.4-.6 6.4 0 8.4 1.8 2-1.8 5-2.4 8.4-1.8-2.4 2.8-5.2 4.6-8.4 5.4Z" fill="#FF7BA9" opacity=".9"/><path d="M16 22v7" stroke="#5EE6D2" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+      Lake Lotus
+    </a>
+    <nav>
+      <a href="#dashboard">Панель</a>
+      <a href="#team">Отдел</a>
+      <a href="#features">Возможности</a>
+      <a href="#start">Тарифы</a>
+    </nav>
+    <div class="live"><span class="d"></span><span id="clock">LIVE · 00:00:00</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="rv">
+      <div class="eyebrow">Аналитика продаж · реальное время</div>
+      <h1>Озеро данных,<br>где цветёт <span class="it">каждая сделка</span></h1>
+      <p class="lead">Lake Lotus собирает продажи, скорость ответа и планы отдела в одну живую панель. Обновление — каждую секунду, без перезагрузки.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#dashboard">Открыть панель →</a>
+        <a class="btn btn-g" href="#features">Как это работает</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>0.8 <span class="u">с</span></b><span>задержка данных</span></div>
+        <div><b>14<span class="u">+</span></b><span>источников продаж</span></div>
+        <div><b>99.9<span class="u">%</span></b><span>аптайм</span></div>
+      </div>
+    </div>
+    <div class="orb rv">
+      <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
+      <div class="core">
+        <div>
+          <div class="v" id="orbVal">₽ 0</div>
+          <div class="l">выручка сегодня</div>
+        </div>
+      </div>
+      <div class="node n1">CRM</div>
+      <div class="node n2">TG</div>
+      <div class="node n3">ERP</div>
+    </div>
+  </section>
+</main>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="tk">
+    <span>
+      <span>ВЫРУЧКА <i>₽ 4.82M</i> <i class="up">▲ 12.4%</i></span>
+      <span>СДЕЛКИ <i>318</i> <i class="up">▲ 8.1%</i></span>
+      <span>СРЕДНИЙ ЧЕК <i>₽ 15 160</i> <i class="up">▲ 3.6%</i></span>
+      <span>КОНВЕРСИЯ <i>24.7%</i> <i class="dn">▼ 0.8%</i></span>
+      <span>ОТДЕЛ НА ЛИНИИ <i>12 / 14</i></span>
+      <span>ОТВЕТ <i>41 сек</i> <i class="up">▲ 11%</i></span>
+    </span>
+    <span>
+      <span>ВЫРУЧКА <i>₽ 4.82M</i> <i class="up">▲ 12.4%</i></span>
+      <span>СДЕЛКИ <i>318</i> <i class="up">▲ 8.1%</i></span>
+      <span>СРЕДНИЙ ЧЕК <i>₽ 15 160</i> <i class="up">▲ 3.6%</i></span>
+      <span>КОНВЕРСИЯ <i>24.7%</i> <i class="dn">▼ 0.8%</i></span>
+      <span>ОТДЕЛ НА ЛИНИИ <i>12 / 14</i></span>
+      <span>ОТВЕТ <i>41 сек</i> <i class="up">▲ 11%</i></span>
+    </span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- DASHBOARD -->
+  <section id="dashboard">
+    <div class="sec-head rv">
+      <div class="kicker">Панель в реальном времени</div>
+      <h2>Продажи видны раньше, чем находит отчёт</h2>
+      <p>Каждая секунда приводит новые сделки. Смотрите, кто закрывает, где отстаёт план и что происходит в отделе прямо сейчас.</p>
+    </div>
+
+    <div class="dash rv">
+      <div class="dash-top">
+        <div>
+          <h3>Обзор продаж</h3>
+          <div class="sub" id="upd">ОБНОВЛЕНО ТОЛЬКО ЧТО · ИСТОЧНИК: CRM + TELEGRAM + САЙТ</div>
+        </div>
+        <div class="tabs" id="tabs">
+          <button class="tab on" data-t="today">СЕГОДНЯ</button>
+          <button class="tab" data-t="week">НЕДЕЛЯ</button>
+          <button class="tab" data-t="month">МЕСЯЦ</button>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi" style="--k:var(--aqua)">
+          <div class="l">Выручка<svg class="spark" width="64" height="24"><polyline points="0,18 10,14 20,16 30,9 40,11 50,5 64,3" fill="none" stroke="#5EE6D2" stroke-width="1.6"/></svg></div>
+          <div class="v" data-count="4820000" data-fmt="rub">₽ 0</div>
+          <div class="d up">▲ 12.4% к вчера</div>
+        </div>
+        <div class="kpi" style="--k:var(--lotus)">
+          <div class="l">Сделки<svg class="spark" width="64" height="24"><polyline points="0,16 10,17 20,12 30,13 40,8 50,9 64,5" fill="none" stroke="#FF7BA9" stroke-width="1.6"/></svg></div>
+          <div class="v" data-count="318">0</div>
+          <div class="d up">▲ 8.1% к вчера</div>
+        </div>
+        <div class="kpi" style="--k:var(--gold)">
+          <div class="l">Средний чек<svg class="spark" width="64" height="24"><polyline points="0,15 10,13 20,14 30,11 40,12 50,8 64,7" fill="none" stroke="#F5C86B" stroke-width="1.6"/></svg></div>
+          <div class="v" data-count="15160" data-fmt="rub">₽ 0</div>
+          <div class="d up">▲ 3.6% к вчера</div>
+        </div>
+        <div class="kpi" style="--k:var(--violet)">
+          <div class="l">Конверсия<svg class="spark" width="64" height="24"><polyline points="0,8 10,9 20,7 30,10 40,9 50,12 64,11" fill="none" stroke="#A78BFA" stroke-width="1.6"/></svg></div>
+          <div class="v" data-count="24.7" data-fmt="pct">0%</div>
+          <div class="d dn">▼ 0.8% к вчера</div>
+        </div>
+      </div>
+
+      <div class="dash-grid">
+        <!-- chart -->
+        <div class="pane">
+          <div class="pane-h"><h4>Выручка по часам</h4><span>₽ · ПО ЧАСАМ</span></div>
+          <div class="chart" id="chart">
+            <svg viewBox="0 0 640 240" preserveAspectRatio="none" aria-label="График выручки">
+              <defs>
+                <linearGradient id="gradA" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#5EE6D2" stop-opacity=".38"/>
+                  <stop offset="100%" stop-color="#5EE6D2" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <line class="gl" x1="0" y1="30" x2="640" y2="30"/>
+              <line class="gl" x1="0" y1="80" x2="640" y2="80"/>
+              <line class="gl" x1="0" y1="130" x2="640" y2="130"/>
+              <line class="gl" x1="0" y1="180" x2="640" y2="180"/>
+              <text class="lbl" x="2" y="26">400K</text><text class="lbl" x="2" y="76">300K</text>
+              <text class="lbl" x="2" y="126">200K</text><text class="lbl" x="2" y="176">100K</text>
+              <path class="areaP" id="areaP" d=""/>
+              <path class="lineP" id="lineP" d=""/>
+              <g id="dots"></g>
+            </svg>
+            <div class="cursor" id="cursor"></div>
+            <div class="tip" id="tip"></div>
+            <div style="display:flex;justify-content:space-between;font-family:var(--font-m);font-size:9.5px;color:var(--dim);margin-top:8px">
+              <span>09:00</span><span>12:00</span><span>15:00</span><span>18:00</span><span>21:00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- departments -->
+        <div class="pane">
+          <div class="pane-h"><h4>Отделы к плану</h4><span>СЕГОДНЯ</span></div>
+          <div class="bars" id="bars">
+            <div class="bar-row"><div class="top"><span>Продажи · Москва</span><b>118%</b></div><div class="track"><div class="fill" data-w="100" style="background:linear-gradient(90deg,#5EE6D2,#3FBFAE)"></div></div></div>
+            <div class="bar-row"><div class="top"><span>Онлайн-консультанты</span><b>94%</b></div><div class="track"><div class="fill" data-w="94" style="background:linear-gradient(90deg,#A78BFA,#8B72F0)"></div></div></div>
+            <div class="bar-row"><div class="top"><span>Партнёрский отдел</span><b>87%</b></div><div class="track"><div class="fill" data-w="87" style="background:linear-gradient(90deg,#F5C86B,#E8B44F)"></div></div></div>
+            <div class="bar-row"><div class="top"><span>Продажи · СПб</span><b>72%</b></div><div class="track"><div class="fill" data-w="72" style="background:linear-gradient(90deg,#FF7BA9,#F0578F)"></div></div></div>
+            <div class="bar-row"><div class="top"><span>Холодные звонки</span><b>54%</b></div><div class="track"><div class="fill" data-w="54" style="background:linear-gradient(90deg,#7FA39C,#5C817B)"></div></div></div>
+          </div>
+        </div>
+
+        <!-- feed -->
+        <div class="pane" style="grid-column:1/-1">
+          <div class="pane-h"><h4>Лента событий отдела</h4><span id="feedCount">0 СОБЫТИЙ</span></div>
+          <div class="feed" id="feed"></div>
+          <div class="feed-more">— ПОТОК ОБНОВЛЯЕТСЯ АВТОМАТИЧЕСКИ —</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team">
+    <div class="sec-head rv">
+      <div class="kicker">Отдел в реальном времени</div>
+      <h2>Видно каждого — без микроменеджмента</h2>
+      <p>Статус, скорость ответа и выполнение плана обновляются вместе с продажами.</p>
+    </div>
+    <div class="team">
+      <div class="mem rv">
+        <div class="h"><div class="ava" style="background:linear-gradient(135deg,#5EE6D2,#3FBFAE)">АК</div><div><b>Анна Ковалёва</b><span>Старший менеджер · онлайн</span></div></div>
+        <div class="stat"><span>Сделок сегодня</span><b data-mem="1">14</b></div>
+        <div class="stat"><span>Выручка</span><b>₽ 612 400</b></div>
+        <div class="stat"><span>Скорость ответа</span><b>23 сек</b></div>
+        <div class="goal"><div class="g-t"><span>ПЛАН ДНЯ</span><span>126%</span></div><div class="track"><div class="fill" data-w="100" style="background:linear-gradient(90deg,#5EE6D2,#3FBFAE)"></div></div></div>
+      </div>
+      <div class="mem rv">
+        <div class="h"><div class="ava" style="background:linear-gradient(135deg,#FF7BA9,#F0578F)">ДМ</div><div><b>Дмитрий Морозов</b><span>Менеджер · онлайн</span></div></div>
+        <div class="stat"><span>Сделок сегодня</span><b data-mem="2">11</b></div>
+        <div class="stat"><span>Выручка</span><b>₽ 487 900</b></div>
+        <div class="stat"><span>Скорость ответа</span><b>41 сек</b></div>
+        <div class="goal"><div class="g-t"><span>ПЛАН ДНЯ</span><span>98%</span></div><div class="track"><div class="fill" data-w="98" style="background:linear-gradient(90deg,#FF7BA9,#F0578F)"></div></div></div>
+      </div>
+      <div class="mem rv">
+        <div class="h"><div class="ava" style="background:linear-gradient(135deg,#F5C86B,#E8B44F)">ЕС</div><div><b>Елена Соколова</b><span>Менеджер · перерыв</span></div></div>
+        <div class="stat"><span>Сделок сегодня</span><b data-mem="3">9</b></div>
+        <div class="stat"><span>Выручка</span><b>₽ 401 200</b></div>
+        <div class="stat"><span>Скорость ответа</span><b>35 сек</b></div>
+        <div class="goal"><div class="g-t"><span>ПЛАН ДНЯ</span><span>84%</span></div><div class="track"><div class="fill" data-w="84" style="background:linear-gradient(90deg,#F5C86B,#E8B44F)"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="sec-head rv">
+      <div class="kicker">Возможности</div>
+      <h2>Три вещи, ради которых открывают Lotus каждое утро</h2>
+    </div>
+    <div class="feats">
+      <div class="feat rv"><div class="glow"></div><div class="n">01 / STREAM</div><h3>Поток сделок</h3><p>Каждая продажа из CRM, сайта и Telegram попадает в панель меньше чем через секунду. Никаких ночных выгрузок.</p></div>
+      <div class="feat rv"><div class="glow"></div><div class="n">02 / TEAM</div><h3>Живой отдел</h3><p>Кто на линии, кто закрывает, кто отстаёт от плана. Статусы и цели обновляются вместе с продажами.</p></div>
+      <div class="feat rv"><div class="glow"></div><div class="n">03 / ALERTS</div><h3>Тихие оповещения</h3><p>Спад конверсии, простой отдела или рост оттока — Lotus заметит первым и пришлёт сигнал в Telegram.</p></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="start" style="padding-top:20px">
+    <div class="cta rv">
+      <div class="ripple"></div><div class="ripple r2"></div><div class="ripple r3"></div>
+      <div style="position:relative">
+        <div class="kicker" style="color:var(--lotus)">14 дней бесплатно</div>
+        <h2>Пусть ваши данные расцветут</h2>
+        <p>Подключите CRM за 5 минут и получите живую панель продаж уже сегодня. Карта не нужна.</p>
+        <div class="cta-row" style="justify-content:center">
+          <a class="btn btn-p" href="#dashboard">Начать бесплатно</a>
+          <a class="btn btn-g" href="#dashboard">Запросить демо</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap f-row">
+    <div>© 2026 Lake Lotus · аналитика продаж в реальном времени</div>
+    <div>
+      <a href="#dashboard">Панель</a>
+      <a href="#team">Отдел</a>
+      <a href="#features">Возможности</a>
+      <a href="#start">Тарифы</a>
+    </div>
+  </div>
+</footer>
+
+<script src="lotus.js"></script>
+</body>
+</html>
+

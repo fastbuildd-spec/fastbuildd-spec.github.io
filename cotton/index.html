@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cotton Forest — эко-одежда с оплатой в Telegram</title>
+<meta name="description" content="Cotton Forest — магазин эко-одежды. Живые остатки, быстрая оплата внутри Telegram Mini App.">
+<link href="../fonts/cotton.css" rel="stylesheet">
+<link rel="stylesheet" href="cotton.css">
+</head>
+<body>
+
+<header>
+  <div class="hdr">
+    <a class="logo" href="#"><span class="leaf">❧</span>Cotton Forest</a>
+    <nav class="main">
+      <a href="#sync">Остатки</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#telegram">Telegram</a>
+      <a href="#values">О бренде</a>
+    </nav>
+    <div class="hdr-actions">
+      <button class="icon-btn tg-btn" onclick="openTg()">✈ Mini App</button>
+      <button class="icon-btn" onclick="openCart()">Корзина <span class="count" id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero wrap">
+  <div class="hero-grid">
+    <div class="rv">
+      <div class="tag">Эко-одежда из хлопка и льна</div>
+      <h1>Одежда,<br>выращенная <em>в лесу</em></h1>
+      <p class="lead">Платья, худи и футболки из органического хлопка. Живые остатки на каждой карточке и оплата в два касания — прямо внутри Telegram.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#catalog">Смотреть каталог</a>
+        <button class="btn btn-tg" onclick="openTg()">✈ Открыть в Telegram</button>
+      </div>
+      <div class="hero-stats">
+        <div><b>100%</b><span>органическое волокно</span></div>
+        <div><b>24 ч</b><span>доставка по городу</span></div>
+        <div><b>0 ₽</b><span>комиссия за оплату</span></div>
+      </div>
+    </div>
+    <div class="hero-media rv">
+      <img class="main-img" alt="Эко-одежда Cotton Forest" src="../img/goods/hero.webp">
+      <div class="float-card a">
+        <div class="t"><span class="dot-live"></span> Остатки синхронизированы</div>
+        <div class="v">все 8 позиций</div>
+      </div>
+      <div class="float-card b">
+        <div class="t">Оплата в Telegram</div>
+        <div class="v">3 секунды</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>Органический хлопок <i>❧</i> Лён <i>❧</i> Переработанное волокно <i>❧</i> Без пластика <i>❧</i> Живые остатки <i>❧</i> Оплата в Telegram <i>❧</i></span>
+    <span>Органический хлопок <i>❧</i> Лён <i>❧</i> Переработанное волокно <i>❧</i> Без пластика <i>❧</i> Живые остатки <i>❧</i> Оплата в Telegram <i>❧</i></span>
+  </div>
+</div>
+
+<!-- SYNC -->
+<section id="sync">
+  <div class="wrap">
+    <div class="sync rv">
+      <div>
+        <div class="kicker" style="color:#9DD4A8">Синхронизация остатков</div>
+        <h2>Остатки всегда честные</h2>
+        <p>Каждая покупка в любом канале обновляет склад за долю секунды. Ни вы, ни клиент не увидите «товар закончился» в корзине.</p>
+        <ul>
+          <li>Единый склад для сайта и Telegram Mini App</li>
+          <li>Резерв на 15 минут при оформлении заказа</li>
+          <li>Автоматическое снятие позиции с продажи</li>
+        </ul>
+      </div>
+      <div class="sync-panel">
+        <div class="row"><b>Склад: Москва</b><span class="stock-pill" id="syncStatus"><span class="dot-live" style="display:inline-block"></span> online</span></div>
+        <div class="row"><span>Футболка «Field»</span><b id="s1">12 шт</b></div>
+        <div class="row"><span>Худи «Moss»</span><b id="s2">5 шт</b></div>
+        <div class="row"><span>Платье «Linen Air»</span><b id="s3">3 шт</b></div>
+        <div class="sync-foot"><span id="syncTime">последнее обновление: сейчас</span><span>⟳ автообновление</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section id="catalog" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="kicker">Каталог</div>
+      <h2>Новая коллекция «Understory»</h2>
+      <p>Каждая вещь окрашена растительными пигментами. Остатки обновляются в реальном времени.</p>
+    </div>
+    <div class="filters rv" id="filters">
+      <button class="chip on" data-f="all">Всё</button>
+      <button class="chip" data-f="tshirt">Футболки</button>
+      <button class="chip" data-f="hoodie">Худи и свитшоты</button>
+      <button class="chip" data-f="dress">Платья</button>
+      <button class="chip" data-f="pants">Брюки</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- TELEGRAM -->
+<section id="telegram" style="background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap tg">
+    <div class="rv">
+      <div class="kicker">Telegram Mini App</div>
+      <h2>Оплата внутри чата</h2>
+      <p style="margin-top:14px;color:var(--ink-soft);font-size:16.5px;max-width:46ch">Никаких редиректов и ввода карты. Корзина, статус склада и оплата — в одном окне бота.</p>
+      <div class="tg-steps">
+        <div class="tg-step"><div class="n">1</div><div><h4>Бот присылает карточку товара</h4><p>С актуальной ценой и остатком на момент сообщения.</p></div></div>
+        <div class="tg-step"><div class="n">2</div><div><h4>Вы подтверждаете заказ</h4><p>Mini App открывается поверх чата, товар резервируется на 15 минут.</p></div></div>
+        <div class="tg-step"><div class="n">3</div><div><h4>Оплата в один тап</h4><p>Карта, СБП или Telegram Stars — без перехода на сторонние сайты.</p></div></div>
+      </div>
+      <div class="hero-cta" style="margin-top:28px">
+        <button class="btn btn-tg" onclick="openTg()">✈ Попробовать Mini App</button>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="tg-top"><div class="ava">❧</div><div><b>Cotton Forest</b><small>бот · онлайн</small></div></div>
+          <div class="tg-body">
+            <div class="bub">Привет! Платье «Linen Air» снова в наличии — осталось 3 шт.</div>
+            <div class="bub sys">📦 Остаток обновлён: 3 шт</div>
+            <div class="bub me">Хочу оформить</div>
+            <div class="bub">Отлично, открываю оплату 👇</div>
+          </div>
+          <div class="miniapp">
+            <div class="ma-h"><span>Cotton Forest · заказ</span><span>×</span></div>
+            <div class="ma-b">
+              <div class="ma-line"><span>Платье «Linen Air» × 1</span><b>6 100 ₽</b></div>
+              <div class="ma-line"><span>Доставка</span><b>бесплатно</b></div>
+              <div class="ma-line"><span>Резерв</span><b>14:52</b></div>
+              <div class="ma-line"><span>Итого</span><b style="font-size:16px">6 100 ₽</b></div>
+              <button class="ma-pay" onclick="openPay()">⚡ Оплатить за 3 секунды</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section id="values">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="kicker">О бренде</div>
+      <h2>Три принципа Cotton Forest</h2>
+    </div>
+    <div class="vals">
+      <div class="val rv"><div class="ic">🌱</div><h3>Честный состав</h3><p>100% органический хлопок и лён с сертификатом GOTS. Никакого полиэстера в основе.</p></div>
+      <div class="val rv"><div class="ic">📦</div><h3>Живые остатки</h3><p>Мы показываем реальное количество вещей на складе. Не производим лишнее — производим нужное.</p></div>
+      <div class="val rv"><div class="ic">✈</div><h3>Оплата в Telegram</h3><p>Покупка закрывается внутри мессенджера за три секунды. Без приложений и лишних форм.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band rv">
+      <h2>Соберите свой заказ</h2>
+      <p>Откройте каталог, добавьте вещи в корзину и оплатите в Telegram. Остаток закрепится за вами на 15 минут.</p>
+      <a class="btn btn-dark" href="#catalog">Перейти в каталог</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="logo" href="#" style="margin-bottom:10px"><span class="leaf">❧</span>Cotton Forest</a>
+        <p style="max-width:34ch">Эко-одежда из органического хлопка и льна. Синхронизация остатков и оплата в Telegram Mini App.</p>
+      </div>
+      <div><h5>Магазин</h5><a href="#catalog">Каталог</a><a href="#catalog">Новинки</a><a href="#values">О бренде</a></div>
+      <div><h5>Помощь</h5><a href="#telegram">Оплата</a><a href="#">Доставка</a><a href="#">Возврат</a></div>
+      <div><h5>Связь</h5><a href="#" onclick="openTg();return false">Telegram-бот</a><a href="#">hello@cottonforest.ru</a><a href="#">Москва, Лесная 12</a></div>
+    </div>
+    <div class="f-bot"><span>© 2026 Cotton Forest</span><span>Сделано с заботой о лесе ❧</span></div>
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+<aside class="drawer" id="drawer" aria-label="Корзина">
+  <div class="dr-h"><h3>Корзина</h3><button class="close" onclick="closeAll()" aria-label="Закрыть">✕</button></div>
+  <div class="dr-items" id="drItems"></div>
+  <div class="dr-f">
+    <div class="line"><span>Товары</span><span id="subT">0 ₽</span></div>
+    <div class="line"><span>Доставка</span><span>бесплатно</span></div>
+    <div class="line total"><span>Итого</span><span id="totT">0 ₽</span></div>
+    <button class="btn btn-tg" onclick="openPay()">✈ Оплатить в Telegram</button>
+    <div class="pay-note">Остаток резервируется на 15 минут</div>
+  </div>
+</aside>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="box">
+    <div class="m-ic" id="mIc">✈</div>
+    <h3 id="mTitle">Оплата в Telegram</h3>
+    <p id="mText">Открываем Mini App и подтверждаем заказ.</p>
+    <div class="steps" id="mSteps">
+      <div class="step-dot"><i></i></div>
+      <div class="step-dot"><i></i></div>
+      <div class="step-dot"><i></i></div>
+    </div>
+    <div class="step-label" id="mLabel">Подключение к боту…</div>
+    <button class="btn btn-dark" id="mBtn" style="display:none" onclick="closeAll()">Вернуться в магазин</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="cotton.js"></script>
+</body>
+</html>
+
